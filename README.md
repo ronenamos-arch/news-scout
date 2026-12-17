@@ -31,8 +31,7 @@ The page is a replay of the run, with its real data. Press F11 for full screen a
 
 ## Build your own
 
-The prompts I used are in [PROMPTS.md](PROMPTS.md). The blocks are explained, one page each, in my free book: https://learnwithhasan.com/books/ai-agentic-automation-blocks/
-
+The prompts I used are in [PROMPTS.md](PROMPTS.md). The blocks are explained, one page each, in my book
 ## License
 
 MIT, see [LICENSE](LICENSE).
